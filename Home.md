@@ -1,5 +1,8 @@
 *work-in-progress / draft / kind-of-a-roadmap / amtc-config does not exist yet*
 
+Intro: AMT remote power management using amtc [DRAFT]
+-----------------------------------------------------
+
 The development intension behind amtc was to be able to
 efficiently monitor, power-control on a scheduled basis
 and interactively manage a bigger bunch of PCs equipped
@@ -176,4 +179,3 @@ To get started with amtc-web, put the named folder somewhere
 below your webserver's DocumentRoot. Currently, you'll still
 need to be a bit creative to create CGI scripts that call
 amtc to gather roominfo yourself... See, work in progress ;-)
-
