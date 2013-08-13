@@ -180,4 +180,4 @@ below your webserver's DocumentRoot. Currently, you'll still
 need to be a bit creative to create CGI scripts that call
 amtc to gather roominfo yourself... See, work in progress ;-)
 
-![amtc-web as of 0.2.4](https://raw.github.com/schnoddelbotz/amtc/master/amtc-web/img/amtc-web-0.2.4.png)
+![amtc-web as of 0.2.4](https://raw.github.com/schnoddelbotz/amtc/master/amtc-web/img/amtc-web.png)
